@@ -1,7 +1,8 @@
-streamlit==1.35.0
+streamlit==1.54.0
 numpy==1.26.4
 scipy==1.13.1
 pandas==2.2.2
+pyarrow==20.0.0
 matplotlib==3.9.0
 seaborn
 statsmodels
